@@ -2,6 +2,9 @@
 
 **Date:** 26 November 2026
 **Status it supports:** the team has **not finalized the project**. The CropGuard AI dossier is the most-developed candidate but is not locked.
+
+> **UPDATE — 29 November 2026, decision made.** The team has committed to **CropGuard AI**: the formal proposal (`CropGuard_AI_Project_Proposal.pdf`) is drafted and the public showcase site is live at [nawaf-al-hussain.github.io/cropguard-ai](https://nawaf-al-hussain.github.io/cropguard-ai/) (source: [nawaf-al-hussain/cropguard-ai](https://github.com/nawaf-al-hussain/cropguard-ai)). The site reflects the brief's recommendation: four operations with transplanting, weeding and targeted spraying as the locked features, pollination vs earthing-up still decided at the Week-5 PoC gate, precision seed-dispensing as the transplant fallback, and the priced ৳24,774 BOM as the video's cost section. The team is now five members. Everything below is kept unchanged as the decision record that produced this outcome.
+
 **Inputs (all in `selection/sources/`, extracted text in `selection/extracted/`):**
 1. `Curated Project Problems.docx` — the course teacher's problem menu
 2. `CSE Project Show _ Summer '26 .xlsx` — all 36 registered teams this season (sanitized scan: `../competition-scan-summer26.md`)
