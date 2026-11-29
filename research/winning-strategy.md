@@ -147,6 +147,6 @@ Checklist assembled *before* registration closes (dates unknown — monitor the 
 3. **Confirm venue rules:** can the soil plot enter the hall? power strip availability? bench-board fallback decides §6 setup.
 4. **Order the Week-1 first-purchase list (BOM §4)** — the pull test (T1) needs the chassis more than anything else.
 5. **Measure the real brinjal bed** (dossier §17.1) — row spacing sets gripper reach and wheel path; plot levelness requirement gets real numbers.
-6. **Assign owners:** 10-min video, metrics dashboard, reset drill, one-pager/report, registration form — five deliverables across four members.
+6. **Assign owners:** 10-min video, metrics dashboard, reset drill, one-pager/report, registration form — five deliverables across five members (team size confirmed at five, 29 Nov 2026).
 
 *Standing rule: update this document — not hallway memory — when the rubric, dates, or venue answers arrive.*
