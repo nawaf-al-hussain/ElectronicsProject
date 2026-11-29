@@ -10,7 +10,7 @@ An affordable (~BDT 25,000), modular, semi-autonomous agricultural robot: one sh
 
 | Parameter | Value |
 |---|---|
-| Team | 4 students |
+| Team | 5 students (dossier planned 4; five confirmed 29 Nov 2026 — see `project-context.md`) |
 | Time | 2–3 months |
 | Budget | ~BDT 25,000 |
 | Context | University electronics/hardware project showcase |
